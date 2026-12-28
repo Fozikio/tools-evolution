@@ -1,7 +1,7 @@
 # @fozikio/tools-evolution
 
 > **Built into cortex-engine v1.0.0+**
-> These tools are now included in [`@fozikio/cortex-engine`](https://github.com/Fozikio/cortex-engine) core — no separate install needed. This package remains available for use with cortex-engine **v0.x only**. If you're on v1.0.0+, just install `@fozikio/cortex-engine`.
+> These tools are now included in [`@fozikio/cortex-engine`](https://github.com/Fozikio/cortex-engine) core â€” no separate install needed. This package remains available for use with cortex-engine **v0.x only**. If you're on v1.0.0+, just install `@fozikio/cortex-engine`.
 
 
 Evolution tracking plugin for cortex-engine. Propose and track identity changes -- shifts in values, preferences, patterns, or beliefs -- with an auditable proposal workflow.
@@ -21,19 +21,13 @@ npm install @fozikio/tools-evolution
 
 ## Usage
 
+List the package under `plugins` in your cortex config (`.fozikio/agent.yaml`, or `.fozikio/config.yaml` if you have no `agent.yaml`). The engine imports it and registers its tools:
+
 ```yaml
-# cortex-engine config
-plugins:
-  - package: "@fozikio/tools-evolution"
-```
-
-```typescript
-import evolutionPlugin from "@fozikio/tools-evolution";
-import { CortexEngine } from "@fozikio/cortex-engine";
-
-const engine = new CortexEngine({
-  plugins: [evolutionPlugin],
-});
+cortex:
+  store: sqlite
+  plugins:
+    - "@fozikio/tools-evolution"
 ```
 
 ## Documentation
